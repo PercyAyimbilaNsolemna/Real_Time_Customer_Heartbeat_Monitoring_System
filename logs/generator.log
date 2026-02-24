@@ -124,3 +124,25 @@
 2026-02-24 08:14:07 INFO generator service=heartbeat-monitor correlation_id=None Shutdown signal received, closing generator args=tuple
 2026-02-24 08:14:07 INFO generator service=heartbeat-monitor correlation_id=None Generator stopping, flushing producer args=tuple
 2026-02-24 08:14:07 INFO generator service=heartbeat-monitor correlation_id=None Generator exited args=tuple
+2026-02-24 11:12:01 INFO generator service=heartbeat-monitor correlation_id=None Starting generator args=tuple freq_ms=1000 bootstrap=list
+2026-02-24 11:12:01 INFO generator service=heartbeat-monitor correlation_id=52f714dd-24c6-4d87-9e4f-89e438e36843 Generated heartbeat args=tuple
+2026-02-24 11:12:01 INFO generator service=heartbeat-monitor correlation_id=52f714dd-24c6-4d87-9e4f-89e438e36843 Produced heartbeat args=tuple
+2026-02-24 11:12:03 INFO generator service=heartbeat-monitor correlation_id=01d4524c-a1b8-4b2f-8068-d1796885c886 Generated heartbeat args=tuple
+2026-02-24 11:12:03 INFO generator service=heartbeat-monitor correlation_id=01d4524c-a1b8-4b2f-8068-d1796885c886 Produced heartbeat args=tuple
+2026-02-24 11:12:04 INFO generator service=heartbeat-monitor correlation_id=c0ff1772-3bb6-4b41-aa70-f6666c330f66 Generated heartbeat args=tuple
+2026-02-24 11:12:04 INFO generator service=heartbeat-monitor correlation_id=c0ff1772-3bb6-4b41-aa70-f6666c330f66 Produced heartbeat args=tuple
+2026-02-24 11:12:05 INFO generator service=heartbeat-monitor correlation_id=7ea78520-d91b-4d5c-bd08-54ed904f9245 Generated heartbeat args=tuple
+2026-02-24 11:12:05 INFO generator service=heartbeat-monitor correlation_id=7ea78520-d91b-4d5c-bd08-54ed904f9245 Produced heartbeat args=tuple
+2026-02-24 11:12:06 INFO generator service=heartbeat-monitor correlation_id=f00ab682-73f8-4424-9645-6e2fbced1bc0 Generated heartbeat args=tuple
+2026-02-24 11:12:07 INFO generator service=heartbeat-monitor correlation_id=f00ab682-73f8-4424-9645-6e2fbced1bc0 Produced heartbeat args=tuple
+2026-02-24 11:12:08 INFO generator service=heartbeat-monitor correlation_id=c0314f1b-6f1b-4ccf-947b-0cf425c18e80 Generated heartbeat args=tuple
+2026-02-24 11:12:08 INFO generator service=heartbeat-monitor correlation_id=c0314f1b-6f1b-4ccf-947b-0cf425c18e80 Produced heartbeat args=tuple
+2026-02-24 11:12:09 INFO generator service=heartbeat-monitor correlation_id=df56a2ec-1478-4da0-b7a7-7d9ae380d962 Generated heartbeat args=tuple
+2026-02-24 11:12:09 INFO generator service=heartbeat-monitor correlation_id=df56a2ec-1478-4da0-b7a7-7d9ae380d962 Produced heartbeat args=tuple
+2026-02-24 11:12:10 INFO generator service=heartbeat-monitor correlation_id=93caf86a-96e9-4cba-902d-829163d3448e Generated heartbeat args=tuple
+2026-02-24 11:12:10 INFO generator service=heartbeat-monitor correlation_id=93caf86a-96e9-4cba-902d-829163d3448e Produced heartbeat args=tuple
+2026-02-24 11:12:11 INFO generator service=heartbeat-monitor correlation_id=d72d9c51-9e6e-47b5-8725-69915d867382 Generated heartbeat args=tuple
+2026-02-24 11:12:11 INFO generator service=heartbeat-monitor correlation_id=d72d9c51-9e6e-47b5-8725-69915d867382 Produced heartbeat args=tuple
+2026-02-24 11:12:12 INFO generator service=heartbeat-monitor correlation_id=None Shutdown signal received, closing generator args=tuple
+2026-02-24 11:12:12 INFO generator service=heartbeat-monitor correlation_id=None Generator stopping, flushing producer args=tuple
+2026-02-24 11:12:12 INFO generator service=heartbeat-monitor correlation_id=None Generator exited args=tuple

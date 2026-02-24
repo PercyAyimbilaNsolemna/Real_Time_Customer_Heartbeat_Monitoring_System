@@ -15,3 +15,7 @@
 2026-02-24 08:14:07 INFO consumer service=heartbeat-monitor correlation_id=None Shutdown requested, exiting consumer loop args=tuple
 2026-02-24 08:14:07 INFO consumer service=heartbeat-monitor correlation_id=None Consumer shutting down: flushing producer and closing consumer args=tuple
 2026-02-24 08:14:07 INFO consumer service=heartbeat-monitor correlation_id=None Consumer exited args=tuple
+2026-02-24 11:12:01 INFO consumer service=heartbeat-monitor correlation_id=None Starting consumer args=tuple topic=heartbeats group_id=heartbeat-consumer-group
+2026-02-24 11:12:12 INFO consumer service=heartbeat-monitor correlation_id=None Shutdown requested, exiting consumer loop args=tuple
+2026-02-24 11:12:12 INFO consumer service=heartbeat-monitor correlation_id=None Consumer shutting down: flushing producer and closing consumer args=tuple
+2026-02-24 11:12:12 INFO consumer service=heartbeat-monitor correlation_id=None Consumer exited args=tuple
