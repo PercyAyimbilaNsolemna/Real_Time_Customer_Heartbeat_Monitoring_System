@@ -18,6 +18,7 @@ from typing import List
 from app.producer.producer import KafkaHeartbeatProducer
 from app.config import get_settings, parse_bootstrap_servers
 from app.utils.logger import get_logger
+from app.utils.cleaning import clean_heartbeat, DataQualityError
 
 settings = get_settings()
 logger = get_logger("generator")
@@ -67,13 +68,21 @@ def run() -> None:
                 "correlation_id": correlation_id,
                 "service": "producer",
             }
+            logger.info("Generated heartbeat", extra={"heartbeat": hb, "correlation_id": correlation_id})
+            try:
+                # Clean data before sending to Kafka — enforce quality checks
+                cleaned = clean_heartbeat(hb)
+            except DataQualityError as dq:
+                logger.warning("Generated heartbeat failed quality checks, skipping", extra={"error": str(dq), "raw": hb})
+                continue
+
             try:
                 # use customer_id as message key to allow partitioning by customer
                 key = str(customer).encode("utf-8")
-                producer.send(key=key, value=hb)
-                logger.info("Produced heartbeat", extra={"heartbeat": hb, "correlation_id": correlation_id})
+                producer.send(key=key, value=cleaned)
+                logger.info("Produced heartbeat", extra={"heartbeat": cleaned, "correlation_id": cleaned.get('correlation_id')})
             except Exception:
-                logger.exception("Failed to produce heartbeat", extra={"correlation_id": correlation_id})
+                logger.exception("Failed to produce heartbeat", extra={"correlation_id": cleaned.get('correlation_id')})
 
             time.sleep(interval)
 

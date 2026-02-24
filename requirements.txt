@@ -1,0 +1,8 @@
+kafka-python>=2.0.2
+psycopg2-binary>=2.9
+# Pin pydantic v1 to keep BaseSettings available (avoid pydantic v2 breaking change)
+pydantic==1.10.12
+python-dotenv>=1.0
+tenacity>=8.2
+pytest>=7.0
+pytest-mock>=3.10

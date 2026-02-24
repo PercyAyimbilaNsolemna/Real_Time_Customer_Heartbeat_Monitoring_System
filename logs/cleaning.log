@@ -1,0 +1,930 @@
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Validating id field args=tuple
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 UUID validation passed for id args=tuple field=id value=8adb7aad-f031-4fc7-bdea-eb2c0eca7c33
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Validating customer_id field args=tuple
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 UUID validation passed for customer_id args=tuple field=customer_id value=f14d3304-a124-43c7-8742-e697460de302
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Validating heart_rate field args=tuple
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Parsed integer for heart_rate args=tuple field=heart_rate value=95
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=95 min=0 max=300
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Validating recorded_at field args=tuple
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:07.625256+00:00
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:07.625256+00:00
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:07.625256+00:00
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Processing correlation_id args=tuple
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 correlation_id is valid args=tuple
+2026-02-24 04:45:07 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Validating id field args=tuple
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 UUID validation passed for id args=tuple field=id value=6416a727-668b-4621-be21-e5ccdbeb8f67
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Validating customer_id field args=tuple
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Validating heart_rate field args=tuple
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Parsed integer for heart_rate args=tuple field=heart_rate value=70
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=70 min=0 max=300
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Validating recorded_at field args=tuple
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:09.570532+00:00
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:09.570532+00:00
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:09.570532+00:00
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Processing correlation_id args=tuple
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 correlation_id is valid args=tuple
+2026-02-24 04:45:09 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Validating id field args=tuple
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 UUID validation passed for id args=tuple field=id value=dbaa9c7a-b09e-4300-903d-eed6900f98f1
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Validating customer_id field args=tuple
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 UUID validation passed for customer_id args=tuple field=customer_id value=453d42f2-3049-4ce6-8e15-860d5cfca935
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Validating heart_rate field args=tuple
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Parsed integer for heart_rate args=tuple field=heart_rate value=66
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=66 min=0 max=300
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Validating recorded_at field args=tuple
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:10.635950+00:00
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:10.635950+00:00
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:10.635950+00:00
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Processing correlation_id args=tuple
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 correlation_id is valid args=tuple
+2026-02-24 04:45:10 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Validating id field args=tuple
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 UUID validation passed for id args=tuple field=id value=4f9d54fc-6f79-4345-908a-4744a334b00a
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Validating customer_id field args=tuple
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 UUID validation passed for customer_id args=tuple field=customer_id value=8728dd06-d9ff-495a-ab95-f7f08e093af8
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Validating heart_rate field args=tuple
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Parsed integer for heart_rate args=tuple field=heart_rate value=85
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=85 min=0 max=300
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Validating recorded_at field args=tuple
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:11.665128+00:00
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:11.665128+00:00
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:11.665128+00:00
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Processing correlation_id args=tuple
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 correlation_id is valid args=tuple
+2026-02-24 04:45:11 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Validating id field args=tuple
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 UUID validation passed for id args=tuple field=id value=16a74c64-edf7-47de-a08f-fd4de8f5b750
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Validating customer_id field args=tuple
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 UUID validation passed for customer_id args=tuple field=customer_id value=453d42f2-3049-4ce6-8e15-860d5cfca935
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Validating heart_rate field args=tuple
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Parsed integer for heart_rate args=tuple field=heart_rate value=65
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=65 min=0 max=300
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Validating recorded_at field args=tuple
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:12.697659+00:00
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:12.697659+00:00
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:12.697659+00:00
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Processing correlation_id args=tuple
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 correlation_id is valid args=tuple
+2026-02-24 04:45:12 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Validating id field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 UUID validation passed for id args=tuple field=id value=a03bda08-82d9-430e-9e2d-769171d90814
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Validating customer_id field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 UUID validation passed for customer_id args=tuple field=customer_id value=1902477a-e3d2-482a-ad71-c6c053a689f9
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Validating heart_rate field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Parsed integer for heart_rate args=tuple field=heart_rate value=61
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=61 min=0 max=300
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Validating recorded_at field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:13.716725+00:00
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:13.716725+00:00
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:13.716725+00:00
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Processing correlation_id args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 correlation_id is valid args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Validating id field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 UUID validation passed for id args=tuple field=id value=8adb7aad-f031-4fc7-bdea-eb2c0eca7c33
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Validating customer_id field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 UUID validation passed for customer_id args=tuple field=customer_id value=f14d3304-a124-43c7-8742-e697460de302
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Validating heart_rate field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Parsed integer for heart_rate args=tuple field=heart_rate value=95
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=95 min=0 max=300
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Validating recorded_at field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:07.625256+00:00
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:07.625256+00:00
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:07.625256+00:00
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Processing correlation_id args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 correlation_id is valid args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=8443844a-603e-4582-b348-bbe4e4b675e1 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Validating id field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 UUID validation passed for id args=tuple field=id value=6416a727-668b-4621-be21-e5ccdbeb8f67
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Validating customer_id field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Validating heart_rate field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Parsed integer for heart_rate args=tuple field=heart_rate value=70
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=70 min=0 max=300
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Validating recorded_at field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:09.570532+00:00
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:09.570532+00:00
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:09.570532+00:00
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Processing correlation_id args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 correlation_id is valid args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=1386ff92-752e-4b41-bd0f-143451cd3912 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Validating id field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 UUID validation passed for id args=tuple field=id value=dbaa9c7a-b09e-4300-903d-eed6900f98f1
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Validating customer_id field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 UUID validation passed for customer_id args=tuple field=customer_id value=453d42f2-3049-4ce6-8e15-860d5cfca935
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Validating heart_rate field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Parsed integer for heart_rate args=tuple field=heart_rate value=66
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=66 min=0 max=300
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Validating recorded_at field args=tuple
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:10.635950+00:00
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:10.635950+00:00
+2026-02-24 04:45:13 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:10.635950+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Processing correlation_id args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 correlation_id is valid args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=b5b25f26-796e-4b41-98f0-f2c92cc70565 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Validating id field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 UUID validation passed for id args=tuple field=id value=4f9d54fc-6f79-4345-908a-4744a334b00a
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Validating customer_id field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 UUID validation passed for customer_id args=tuple field=customer_id value=8728dd06-d9ff-495a-ab95-f7f08e093af8
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Validating heart_rate field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Parsed integer for heart_rate args=tuple field=heart_rate value=85
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=85 min=0 max=300
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Validating recorded_at field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:11.665128+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:11.665128+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:11.665128+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Processing correlation_id args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 correlation_id is valid args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=c848715b-1ef5-4489-b6e5-36a05c6f0f71 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Validating id field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 UUID validation passed for id args=tuple field=id value=16a74c64-edf7-47de-a08f-fd4de8f5b750
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Validating customer_id field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 UUID validation passed for customer_id args=tuple field=customer_id value=453d42f2-3049-4ce6-8e15-860d5cfca935
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Validating heart_rate field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Parsed integer for heart_rate args=tuple field=heart_rate value=65
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=65 min=0 max=300
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Validating recorded_at field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:12.697659+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:12.697659+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:12.697659+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Processing correlation_id args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 correlation_id is valid args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=d73e4cb7-3387-4003-92f2-817ab8c3ea41 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Validating id field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 UUID validation passed for id args=tuple field=id value=a03bda08-82d9-430e-9e2d-769171d90814
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Validating customer_id field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 UUID validation passed for customer_id args=tuple field=customer_id value=1902477a-e3d2-482a-ad71-c6c053a689f9
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Validating heart_rate field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Parsed integer for heart_rate args=tuple field=heart_rate value=61
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=61 min=0 max=300
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Validating recorded_at field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:13.716725+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:13.716725+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:13.716725+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Processing correlation_id args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 correlation_id is valid args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=1150059f-14b5-42e4-a196-d5b6b5fbabc5 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Validating id field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e UUID validation passed for id args=tuple field=id value=53b682f4-4046-4c6b-8780-e9069b8daaea
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Validating customer_id field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e UUID validation passed for customer_id args=tuple field=customer_id value=ed2c9959-9627-4dca-a059-df0486fbeaa1
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Validating heart_rate field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Parsed integer for heart_rate args=tuple field=heart_rate value=97
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Integer bounds check passed for heart_rate args=tuple field=heart_rate value=97 min=0 max=300
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Validating recorded_at field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:14.767847+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:14.767847+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:14.767847+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Processing correlation_id args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e correlation_id is valid args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Validating id field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e UUID validation passed for id args=tuple field=id value=53b682f4-4046-4c6b-8780-e9069b8daaea
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Validating customer_id field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e UUID validation passed for customer_id args=tuple field=customer_id value=ed2c9959-9627-4dca-a059-df0486fbeaa1
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Validating heart_rate field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Parsed integer for heart_rate args=tuple field=heart_rate value=97
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Integer bounds check passed for heart_rate args=tuple field=heart_rate value=97 min=0 max=300
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Validating recorded_at field args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:14.767847+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:14.767847+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:14.767847+00:00
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Processing correlation_id args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e correlation_id is valid args=tuple
+2026-02-24 04:45:14 INFO cleaning service=heartbeat-monitor correlation_id=374b9191-dc71-4bc4-a23b-2895de658e1e Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Validating id field args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 UUID validation passed for id args=tuple field=id value=a31dfefa-dc16-444b-b131-5e746a4f0ed8
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Validating customer_id field args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 UUID validation passed for customer_id args=tuple field=customer_id value=0902d8bc-1bc2-447f-b62f-21b842be4320
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Validating heart_rate field args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Parsed integer for heart_rate args=tuple field=heart_rate value=94
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=94 min=0 max=300
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Validating recorded_at field args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:15.786768+00:00
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:15.786768+00:00
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:15.786768+00:00
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Processing correlation_id args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 correlation_id is valid args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Validating id field args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 UUID validation passed for id args=tuple field=id value=a31dfefa-dc16-444b-b131-5e746a4f0ed8
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Validating customer_id field args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 UUID validation passed for customer_id args=tuple field=customer_id value=0902d8bc-1bc2-447f-b62f-21b842be4320
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Validating heart_rate field args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Parsed integer for heart_rate args=tuple field=heart_rate value=94
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=94 min=0 max=300
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Validating recorded_at field args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:15.786768+00:00
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:15.786768+00:00
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:15.786768+00:00
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Processing correlation_id args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 correlation_id is valid args=tuple
+2026-02-24 04:45:15 INFO cleaning service=heartbeat-monitor correlation_id=c6d58fd2-3290-4151-989a-2a99002aa231 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Validating id field args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f UUID validation passed for id args=tuple field=id value=c00e8e5b-776c-4392-8698-2163bed153ac
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Validating customer_id field args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f UUID validation passed for customer_id args=tuple field=customer_id value=f14d3304-a124-43c7-8742-e697460de302
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Validating heart_rate field args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Parsed integer for heart_rate args=tuple field=heart_rate value=99
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Integer bounds check passed for heart_rate args=tuple field=heart_rate value=99 min=0 max=300
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Validating recorded_at field args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:16.805597+00:00
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:16.805597+00:00
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:16.805597+00:00
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Processing correlation_id args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f correlation_id is valid args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Validating id field args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f UUID validation passed for id args=tuple field=id value=c00e8e5b-776c-4392-8698-2163bed153ac
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Validating customer_id field args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f UUID validation passed for customer_id args=tuple field=customer_id value=f14d3304-a124-43c7-8742-e697460de302
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Validating heart_rate field args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Parsed integer for heart_rate args=tuple field=heart_rate value=99
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Integer bounds check passed for heart_rate args=tuple field=heart_rate value=99 min=0 max=300
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Validating recorded_at field args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:16.805597+00:00
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:16.805597+00:00
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:16.805597+00:00
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Processing correlation_id args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f correlation_id is valid args=tuple
+2026-02-24 04:45:16 INFO cleaning service=heartbeat-monitor correlation_id=eb0422cd-ec72-400d-8d40-a88d78f4696f Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Validating id field args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b UUID validation passed for id args=tuple field=id value=61145fea-423c-4fe3-9dfa-0ef2ae70eb98
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Validating customer_id field args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b UUID validation passed for customer_id args=tuple field=customer_id value=b3c46b75-27bf-41aa-b7bf-c013e878d4d0
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Validating heart_rate field args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Parsed integer for heart_rate args=tuple field=heart_rate value=96
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Integer bounds check passed for heart_rate args=tuple field=heart_rate value=96 min=0 max=300
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Validating recorded_at field args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:17.834116+00:00
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:17.834116+00:00
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:17.834116+00:00
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Processing correlation_id args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b correlation_id is valid args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Validating id field args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b UUID validation passed for id args=tuple field=id value=61145fea-423c-4fe3-9dfa-0ef2ae70eb98
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Validating customer_id field args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b UUID validation passed for customer_id args=tuple field=customer_id value=b3c46b75-27bf-41aa-b7bf-c013e878d4d0
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Validating heart_rate field args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Parsed integer for heart_rate args=tuple field=heart_rate value=96
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Integer bounds check passed for heart_rate args=tuple field=heart_rate value=96 min=0 max=300
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Validating recorded_at field args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:17.834116+00:00
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:17.834116+00:00
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:17.834116+00:00
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Processing correlation_id args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b correlation_id is valid args=tuple
+2026-02-24 04:45:17 INFO cleaning service=heartbeat-monitor correlation_id=731e3aa0-65a3-499f-a079-5ed9c28b406b Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Validating id field args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 UUID validation passed for id args=tuple field=id value=4a085e46-75d3-45ac-b958-5bf1b5c299f3
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Validating customer_id field args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 UUID validation passed for customer_id args=tuple field=customer_id value=0902d8bc-1bc2-447f-b62f-21b842be4320
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Validating heart_rate field args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Parsed integer for heart_rate args=tuple field=heart_rate value=87
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=87 min=0 max=300
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Validating recorded_at field args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:18.867527+00:00
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:18.867527+00:00
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:18.867527+00:00
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Processing correlation_id args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 correlation_id is valid args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Validating id field args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 UUID validation passed for id args=tuple field=id value=4a085e46-75d3-45ac-b958-5bf1b5c299f3
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Validating customer_id field args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 UUID validation passed for customer_id args=tuple field=customer_id value=0902d8bc-1bc2-447f-b62f-21b842be4320
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Validating heart_rate field args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Parsed integer for heart_rate args=tuple field=heart_rate value=87
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=87 min=0 max=300
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Validating recorded_at field args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:18.867527+00:00
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:18.867527+00:00
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:18.867527+00:00
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Processing correlation_id args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 correlation_id is valid args=tuple
+2026-02-24 04:45:18 INFO cleaning service=heartbeat-monitor correlation_id=fc1cd0cd-b7af-47c9-90e3-369432023943 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Validating id field args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 UUID validation passed for id args=tuple field=id value=fa4185cc-9594-49e3-bb7d-d33c868c1c51
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Validating customer_id field args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 UUID validation passed for customer_id args=tuple field=customer_id value=453d42f2-3049-4ce6-8e15-860d5cfca935
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Validating heart_rate field args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Parsed integer for heart_rate args=tuple field=heart_rate value=93
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=93 min=0 max=300
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Validating recorded_at field args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:19.900238+00:00
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:19.900238+00:00
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:19.900238+00:00
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Processing correlation_id args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 correlation_id is valid args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Validating id field args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 UUID validation passed for id args=tuple field=id value=fa4185cc-9594-49e3-bb7d-d33c868c1c51
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Validating customer_id field args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 UUID validation passed for customer_id args=tuple field=customer_id value=453d42f2-3049-4ce6-8e15-860d5cfca935
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Validating heart_rate field args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Parsed integer for heart_rate args=tuple field=heart_rate value=93
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=93 min=0 max=300
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Validating recorded_at field args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:19.900238+00:00
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:19.900238+00:00
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:19.900238+00:00
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Processing correlation_id args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 correlation_id is valid args=tuple
+2026-02-24 04:45:19 INFO cleaning service=heartbeat-monitor correlation_id=22a4a688-4110-4597-8aca-dbbf3e00d466 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Validating id field args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 UUID validation passed for id args=tuple field=id value=e4814da2-be62-4c07-a2d9-d2e1e7bca7c3
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Validating customer_id field args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 UUID validation passed for customer_id args=tuple field=customer_id value=ed2c9959-9627-4dca-a059-df0486fbeaa1
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Validating heart_rate field args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Parsed integer for heart_rate args=tuple field=heart_rate value=66
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=66 min=0 max=300
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Validating recorded_at field args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:20.918483+00:00
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:20.918483+00:00
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:20.918483+00:00
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Processing correlation_id args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 correlation_id is valid args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Validating id field args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 UUID validation passed for id args=tuple field=id value=e4814da2-be62-4c07-a2d9-d2e1e7bca7c3
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Validating customer_id field args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 UUID validation passed for customer_id args=tuple field=customer_id value=ed2c9959-9627-4dca-a059-df0486fbeaa1
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Validating heart_rate field args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Parsed integer for heart_rate args=tuple field=heart_rate value=66
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=66 min=0 max=300
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Validating recorded_at field args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:20.918483+00:00
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:20.918483+00:00
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:20.918483+00:00
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Processing correlation_id args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 correlation_id is valid args=tuple
+2026-02-24 04:45:20 INFO cleaning service=heartbeat-monitor correlation_id=8d9e2e1b-016a-4aae-8339-d7cc4c55dd52 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Validating id field args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 UUID validation passed for id args=tuple field=id value=eef0ff8e-d5d9-46f9-959e-3bb1ad380ad0
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Validating customer_id field args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 UUID validation passed for customer_id args=tuple field=customer_id value=f14d3304-a124-43c7-8742-e697460de302
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Validating heart_rate field args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Parsed integer for heart_rate args=tuple field=heart_rate value=81
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=81 min=0 max=300
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Validating recorded_at field args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:21.950300+00:00
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:21.950300+00:00
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:21.950300+00:00
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Processing correlation_id args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 correlation_id is valid args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Validating id field args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 UUID validation passed for id args=tuple field=id value=eef0ff8e-d5d9-46f9-959e-3bb1ad380ad0
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Validating customer_id field args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 UUID validation passed for customer_id args=tuple field=customer_id value=f14d3304-a124-43c7-8742-e697460de302
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Validating heart_rate field args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Parsed integer for heart_rate args=tuple field=heart_rate value=81
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=81 min=0 max=300
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Validating recorded_at field args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:21.950300+00:00
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:21.950300+00:00
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:21.950300+00:00
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Processing correlation_id args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 correlation_id is valid args=tuple
+2026-02-24 04:45:21 INFO cleaning service=heartbeat-monitor correlation_id=1a478223-d1df-4617-8367-8fea696f90c5 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Validating id field args=tuple
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 UUID validation passed for id args=tuple field=id value=e1ad95f4-e21c-4604-b3a5-b8510438a756
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Validating customer_id field args=tuple
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 UUID validation passed for customer_id args=tuple field=customer_id value=b3c46b75-27bf-41aa-b7bf-c013e878d4d0
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Validating heart_rate field args=tuple
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Parsed integer for heart_rate args=tuple field=heart_rate value=191
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=191 min=0 max=300
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Validating recorded_at field args=tuple
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:22.969812+00:00
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:22.969812+00:00
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:22.969812+00:00
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Processing correlation_id args=tuple
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 correlation_id is valid args=tuple
+2026-02-24 04:45:22 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Validating id field args=tuple
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 UUID validation passed for id args=tuple field=id value=e1ad95f4-e21c-4604-b3a5-b8510438a756
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Validating customer_id field args=tuple
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 UUID validation passed for customer_id args=tuple field=customer_id value=b3c46b75-27bf-41aa-b7bf-c013e878d4d0
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Validating heart_rate field args=tuple
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Parsed integer for heart_rate args=tuple field=heart_rate value=191
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=191 min=0 max=300
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Validating recorded_at field args=tuple
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:22.969812+00:00
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:22.969812+00:00
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:22.969812+00:00
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Processing correlation_id args=tuple
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 correlation_id is valid args=tuple
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Validating id field args=tuple
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f UUID validation passed for id args=tuple field=id value=f91ff534-d39f-4b88-8190-edd57dac68e8
+2026-02-24 04:45:23 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Validating customer_id field args=tuple
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f UUID validation passed for customer_id args=tuple field=customer_id value=8ad053de-fbe6-4d66-892f-ef6053987c5c
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Validating heart_rate field args=tuple
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Parsed integer for heart_rate args=tuple field=heart_rate value=91
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Integer bounds check passed for heart_rate args=tuple field=heart_rate value=91 min=0 max=300
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Validating recorded_at field args=tuple
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:23.992697+00:00
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:23.992697+00:00
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:23.992697+00:00
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Processing correlation_id args=tuple
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f correlation_id is valid args=tuple
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Validating id field args=tuple
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f UUID validation passed for id args=tuple field=id value=f91ff534-d39f-4b88-8190-edd57dac68e8
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Validating customer_id field args=tuple
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f UUID validation passed for customer_id args=tuple field=customer_id value=8ad053de-fbe6-4d66-892f-ef6053987c5c
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Validating heart_rate field args=tuple
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Parsed integer for heart_rate args=tuple field=heart_rate value=91
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Integer bounds check passed for heart_rate args=tuple field=heart_rate value=91 min=0 max=300
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Validating recorded_at field args=tuple
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:23.992697+00:00
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:23.992697+00:00
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:23.992697+00:00
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Processing correlation_id args=tuple
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f correlation_id is valid args=tuple
+2026-02-24 04:45:24 INFO cleaning service=heartbeat-monitor correlation_id=f96c2453-38e4-4a8f-9880-8f474c5b9c4f Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Validating id field args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd UUID validation passed for id args=tuple field=id value=115e2185-5af4-4261-8310-a18766038885
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Validating customer_id field args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd UUID validation passed for customer_id args=tuple field=customer_id value=8ad053de-fbe6-4d66-892f-ef6053987c5c
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Validating heart_rate field args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Parsed integer for heart_rate args=tuple field=heart_rate value=96
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Integer bounds check passed for heart_rate args=tuple field=heart_rate value=96 min=0 max=300
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Validating recorded_at field args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:25.019665+00:00
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:25.019665+00:00
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:25.019665+00:00
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Processing correlation_id args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd correlation_id is valid args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Validating id field args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd UUID validation passed for id args=tuple field=id value=115e2185-5af4-4261-8310-a18766038885
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Validating customer_id field args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd UUID validation passed for customer_id args=tuple field=customer_id value=8ad053de-fbe6-4d66-892f-ef6053987c5c
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Validating heart_rate field args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Parsed integer for heart_rate args=tuple field=heart_rate value=96
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Integer bounds check passed for heart_rate args=tuple field=heart_rate value=96 min=0 max=300
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Validating recorded_at field args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:25.019665+00:00
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:25.019665+00:00
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:25.019665+00:00
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Processing correlation_id args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd correlation_id is valid args=tuple
+2026-02-24 04:45:25 INFO cleaning service=heartbeat-monitor correlation_id=0d7def5b-97e6-40e0-abe1-e49fd22688dd Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Validating id field args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f UUID validation passed for id args=tuple field=id value=3505e08a-b493-499e-8192-e24a562cd6f8
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Validating customer_id field args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f UUID validation passed for customer_id args=tuple field=customer_id value=1902477a-e3d2-482a-ad71-c6c053a689f9
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Validating heart_rate field args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Parsed integer for heart_rate args=tuple field=heart_rate value=84
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Integer bounds check passed for heart_rate args=tuple field=heart_rate value=84 min=0 max=300
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Validating recorded_at field args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:26.047517+00:00
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:26.047517+00:00
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:26.047517+00:00
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Processing correlation_id args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f correlation_id is valid args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Validating id field args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f UUID validation passed for id args=tuple field=id value=3505e08a-b493-499e-8192-e24a562cd6f8
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Validating customer_id field args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f UUID validation passed for customer_id args=tuple field=customer_id value=1902477a-e3d2-482a-ad71-c6c053a689f9
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Validating heart_rate field args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Parsed integer for heart_rate args=tuple field=heart_rate value=84
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Integer bounds check passed for heart_rate args=tuple field=heart_rate value=84 min=0 max=300
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Validating recorded_at field args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:26.047517+00:00
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:26.047517+00:00
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:26.047517+00:00
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Processing correlation_id args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f correlation_id is valid args=tuple
+2026-02-24 04:45:26 INFO cleaning service=heartbeat-monitor correlation_id=fb5b4bf1-9230-4699-90eb-4f63feea1c2f Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Validating id field args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 UUID validation passed for id args=tuple field=id value=9e1622da-6103-47be-b247-d078d34f3fe6
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Validating customer_id field args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 UUID validation passed for customer_id args=tuple field=customer_id value=0902d8bc-1bc2-447f-b62f-21b842be4320
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Validating heart_rate field args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Parsed integer for heart_rate args=tuple field=heart_rate value=77
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=77 min=0 max=300
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Validating recorded_at field args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:27.070912+00:00
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:27.070912+00:00
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:27.070912+00:00
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Processing correlation_id args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 correlation_id is valid args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Validating id field args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 UUID validation passed for id args=tuple field=id value=9e1622da-6103-47be-b247-d078d34f3fe6
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Validating customer_id field args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 UUID validation passed for customer_id args=tuple field=customer_id value=0902d8bc-1bc2-447f-b62f-21b842be4320
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Validating heart_rate field args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Parsed integer for heart_rate args=tuple field=heart_rate value=77
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=77 min=0 max=300
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Validating recorded_at field args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:27.070912+00:00
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:27.070912+00:00
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:27.070912+00:00
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Processing correlation_id args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 correlation_id is valid args=tuple
+2026-02-24 04:45:27 INFO cleaning service=heartbeat-monitor correlation_id=078ab919-e629-45aa-b44d-382521115ef3 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Validating id field args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a UUID validation passed for id args=tuple field=id value=25ca0578-1e84-4e4a-98de-796129b6ccf8
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Validating customer_id field args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a UUID validation passed for customer_id args=tuple field=customer_id value=11874c40-b712-4e19-a44c-465d6fddd755
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Validating heart_rate field args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Parsed integer for heart_rate args=tuple field=heart_rate value=87
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Integer bounds check passed for heart_rate args=tuple field=heart_rate value=87 min=0 max=300
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Validating recorded_at field args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:28.090089+00:00
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:28.090089+00:00
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:28.090089+00:00
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Processing correlation_id args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a correlation_id is valid args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Validating id field args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a UUID validation passed for id args=tuple field=id value=25ca0578-1e84-4e4a-98de-796129b6ccf8
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Validating customer_id field args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a UUID validation passed for customer_id args=tuple field=customer_id value=11874c40-b712-4e19-a44c-465d6fddd755
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Validating heart_rate field args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Parsed integer for heart_rate args=tuple field=heart_rate value=87
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Integer bounds check passed for heart_rate args=tuple field=heart_rate value=87 min=0 max=300
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Validating recorded_at field args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:28.090089+00:00
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:28.090089+00:00
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:28.090089+00:00
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Processing correlation_id args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a correlation_id is valid args=tuple
+2026-02-24 04:45:28 INFO cleaning service=heartbeat-monitor correlation_id=59e9e10c-754b-42ce-ae96-7c7d078d505a Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Validating id field args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 UUID validation passed for id args=tuple field=id value=a81e9eef-df43-489f-9bd4-06420187db52
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Validating customer_id field args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 UUID validation passed for customer_id args=tuple field=customer_id value=453d42f2-3049-4ce6-8e15-860d5cfca935
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Validating heart_rate field args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Parsed integer for heart_rate args=tuple field=heart_rate value=31
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=31 min=0 max=300
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Validating recorded_at field args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:29.120470+00:00
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:29.120470+00:00
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:29.120470+00:00
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Processing correlation_id args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 correlation_id is valid args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Validating id field args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 UUID validation passed for id args=tuple field=id value=a81e9eef-df43-489f-9bd4-06420187db52
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Validating customer_id field args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 UUID validation passed for customer_id args=tuple field=customer_id value=453d42f2-3049-4ce6-8e15-860d5cfca935
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Validating heart_rate field args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Parsed integer for heart_rate args=tuple field=heart_rate value=31
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=31 min=0 max=300
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Validating recorded_at field args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:29.120470+00:00
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:29.120470+00:00
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:29.120470+00:00
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Processing correlation_id args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 correlation_id is valid args=tuple
+2026-02-24 04:45:29 INFO cleaning service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Validating id field args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 UUID validation passed for id args=tuple field=id value=ad631a67-c4fe-4aeb-b643-723170e655ed
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Validating customer_id field args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Validating heart_rate field args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Parsed integer for heart_rate args=tuple field=heart_rate value=97
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=97 min=0 max=300
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Validating recorded_at field args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:30.145756+00:00
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:30.145756+00:00
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:30.145756+00:00
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Processing correlation_id args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 correlation_id is valid args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Validating id field args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 UUID validation passed for id args=tuple field=id value=ad631a67-c4fe-4aeb-b643-723170e655ed
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Validating customer_id field args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Validating heart_rate field args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Parsed integer for heart_rate args=tuple field=heart_rate value=97
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=97 min=0 max=300
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Validating recorded_at field args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:30.145756+00:00
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:30.145756+00:00
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:30.145756+00:00
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Processing correlation_id args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 correlation_id is valid args=tuple
+2026-02-24 04:45:30 INFO cleaning service=heartbeat-monitor correlation_id=61d08536-65f9-43ae-91fa-1daceca4ffe4 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Validating id field args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 UUID validation passed for id args=tuple field=id value=d15633ca-607c-4e2a-b870-f74595aae216
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Validating customer_id field args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Validating heart_rate field args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Parsed integer for heart_rate args=tuple field=heart_rate value=81
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=81 min=0 max=300
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Validating recorded_at field args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:31.180961+00:00
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:31.180961+00:00
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:31.180961+00:00
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Processing correlation_id args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 correlation_id is valid args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Validating id field args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 UUID validation passed for id args=tuple field=id value=d15633ca-607c-4e2a-b870-f74595aae216
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Validating customer_id field args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Validating heart_rate field args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Parsed integer for heart_rate args=tuple field=heart_rate value=81
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=81 min=0 max=300
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Validating recorded_at field args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:31.180961+00:00
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:31.180961+00:00
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:31.180961+00:00
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Processing correlation_id args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 correlation_id is valid args=tuple
+2026-02-24 04:45:31 INFO cleaning service=heartbeat-monitor correlation_id=bd5a76b0-cd47-4906-ac81-3c7f80631d98 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Validating id field args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 UUID validation passed for id args=tuple field=id value=53b828ce-69bf-4ece-8661-69174cb991e6
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Validating customer_id field args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 UUID validation passed for customer_id args=tuple field=customer_id value=8ad053de-fbe6-4d66-892f-ef6053987c5c
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Validating heart_rate field args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Parsed integer for heart_rate args=tuple field=heart_rate value=90
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=90 min=0 max=300
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Validating recorded_at field args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:33.265033+00:00
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:33.265033+00:00
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:33.265033+00:00
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Processing correlation_id args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 correlation_id is valid args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Validating id field args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 UUID validation passed for id args=tuple field=id value=53b828ce-69bf-4ece-8661-69174cb991e6
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Validating customer_id field args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 UUID validation passed for customer_id args=tuple field=customer_id value=8ad053de-fbe6-4d66-892f-ef6053987c5c
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Validating heart_rate field args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Parsed integer for heart_rate args=tuple field=heart_rate value=90
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=90 min=0 max=300
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Validating recorded_at field args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:33.265033+00:00
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:33.265033+00:00
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:33.265033+00:00
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Processing correlation_id args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 correlation_id is valid args=tuple
+2026-02-24 04:45:33 INFO cleaning service=heartbeat-monitor correlation_id=9b97ed1a-6114-4465-8fe4-a15c2656a847 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Validating id field args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 UUID validation passed for id args=tuple field=id value=cce39d61-988f-4b0f-89b4-2b0cbc4ec06a
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Validating customer_id field args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 UUID validation passed for customer_id args=tuple field=customer_id value=11874c40-b712-4e19-a44c-465d6fddd755
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Validating heart_rate field args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Parsed integer for heart_rate args=tuple field=heart_rate value=70
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=70 min=0 max=300
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Validating recorded_at field args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:34.297278+00:00
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:34.297278+00:00
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:34.297278+00:00
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Processing correlation_id args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 correlation_id is valid args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Validating id field args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 UUID validation passed for id args=tuple field=id value=cce39d61-988f-4b0f-89b4-2b0cbc4ec06a
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Validating customer_id field args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 UUID validation passed for customer_id args=tuple field=customer_id value=11874c40-b712-4e19-a44c-465d6fddd755
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Validating heart_rate field args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Parsed integer for heart_rate args=tuple field=heart_rate value=70
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=70 min=0 max=300
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Validating recorded_at field args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:34.297278+00:00
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:34.297278+00:00
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:34.297278+00:00
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Processing correlation_id args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 correlation_id is valid args=tuple
+2026-02-24 04:45:34 INFO cleaning service=heartbeat-monitor correlation_id=00507993-d124-4957-a8ba-1186c21bd8e5 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Validating id field args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 UUID validation passed for id args=tuple field=id value=5e97a8a8-0777-4288-b1c1-253893fcd1d1
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Validating customer_id field args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Validating heart_rate field args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Parsed integer for heart_rate args=tuple field=heart_rate value=83
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=83 min=0 max=300
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Validating recorded_at field args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:35.346850+00:00
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:35.346850+00:00
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:35.346850+00:00
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Processing correlation_id args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 correlation_id is valid args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Validating id field args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 UUID validation passed for id args=tuple field=id value=5e97a8a8-0777-4288-b1c1-253893fcd1d1
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Validating customer_id field args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Validating heart_rate field args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Parsed integer for heart_rate args=tuple field=heart_rate value=83
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=83 min=0 max=300
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Validating recorded_at field args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:35.346850+00:00
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:35.346850+00:00
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:35.346850+00:00
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Processing correlation_id args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 correlation_id is valid args=tuple
+2026-02-24 04:45:35 INFO cleaning service=heartbeat-monitor correlation_id=357e21d5-1c9e-43d4-93c6-7aaf7044cba1 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Validating id field args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 UUID validation passed for id args=tuple field=id value=657d1a23-b76a-4e09-9563-d5dd33259604
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Validating customer_id field args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 UUID validation passed for customer_id args=tuple field=customer_id value=ed2c9959-9627-4dca-a059-df0486fbeaa1
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Validating heart_rate field args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Parsed integer for heart_rate args=tuple field=heart_rate value=97
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=97 min=0 max=300
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Validating recorded_at field args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:36.372192+00:00
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:36.372192+00:00
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:36.372192+00:00
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Processing correlation_id args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 correlation_id is valid args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Validating id field args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 UUID validation passed for id args=tuple field=id value=657d1a23-b76a-4e09-9563-d5dd33259604
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Validating customer_id field args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 UUID validation passed for customer_id args=tuple field=customer_id value=ed2c9959-9627-4dca-a059-df0486fbeaa1
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Validating heart_rate field args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Parsed integer for heart_rate args=tuple field=heart_rate value=97
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=97 min=0 max=300
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Validating recorded_at field args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:36.372192+00:00
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:36.372192+00:00
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:36.372192+00:00
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Processing correlation_id args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 correlation_id is valid args=tuple
+2026-02-24 04:45:36 INFO cleaning service=heartbeat-monitor correlation_id=db972572-5858-4588-a09e-4a5654785652 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Validating id field args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 UUID validation passed for id args=tuple field=id value=50935b86-36db-433f-8052-ae17e1b9be0a
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Validating customer_id field args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Validating heart_rate field args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Parsed integer for heart_rate args=tuple field=heart_rate value=83
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=83 min=0 max=300
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Validating recorded_at field args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:37.410798+00:00
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:37.410798+00:00
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:37.410798+00:00
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Processing correlation_id args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 correlation_id is valid args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Validating id field args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 UUID validation passed for id args=tuple field=id value=50935b86-36db-433f-8052-ae17e1b9be0a
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Validating customer_id field args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Validating heart_rate field args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Parsed integer for heart_rate args=tuple field=heart_rate value=83
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=83 min=0 max=300
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Validating recorded_at field args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:37.410798+00:00
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:37.410798+00:00
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:37.410798+00:00
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Processing correlation_id args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 correlation_id is valid args=tuple
+2026-02-24 04:45:37 INFO cleaning service=heartbeat-monitor correlation_id=141cb19f-9a68-46a6-87cb-d1d8df953ee7 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Validating id field args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 UUID validation passed for id args=tuple field=id value=97783d86-5284-46b3-a692-27122f86dfdb
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Validating customer_id field args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 UUID validation passed for customer_id args=tuple field=customer_id value=0902d8bc-1bc2-447f-b62f-21b842be4320
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Validating heart_rate field args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Parsed integer for heart_rate args=tuple field=heart_rate value=87
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=87 min=0 max=300
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Validating recorded_at field args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:38.450468+00:00
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:38.450468+00:00
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:38.450468+00:00
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Processing correlation_id args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 correlation_id is valid args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Validating id field args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 UUID validation passed for id args=tuple field=id value=97783d86-5284-46b3-a692-27122f86dfdb
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Validating customer_id field args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 UUID validation passed for customer_id args=tuple field=customer_id value=0902d8bc-1bc2-447f-b62f-21b842be4320
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Validating heart_rate field args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Parsed integer for heart_rate args=tuple field=heart_rate value=87
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=87 min=0 max=300
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Validating recorded_at field args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:38.450468+00:00
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:38.450468+00:00
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:38.450468+00:00
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Processing correlation_id args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 correlation_id is valid args=tuple
+2026-02-24 04:45:38 INFO cleaning service=heartbeat-monitor correlation_id=4403f921-a0ec-419b-b348-7c4f919a33e7 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Validating id field args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 UUID validation passed for id args=tuple field=id value=51945e15-151e-4cff-bef8-11b77a97f223
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Validating customer_id field args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 UUID validation passed for customer_id args=tuple field=customer_id value=ed2c9959-9627-4dca-a059-df0486fbeaa1
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Validating heart_rate field args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Parsed integer for heart_rate args=tuple field=heart_rate value=78
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=78 min=0 max=300
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Validating recorded_at field args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:39.478594+00:00
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:39.478594+00:00
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:39.478594+00:00
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Processing correlation_id args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 correlation_id is valid args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Validating id field args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 UUID validation passed for id args=tuple field=id value=51945e15-151e-4cff-bef8-11b77a97f223
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Validating customer_id field args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 UUID validation passed for customer_id args=tuple field=customer_id value=ed2c9959-9627-4dca-a059-df0486fbeaa1
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Validating heart_rate field args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Parsed integer for heart_rate args=tuple field=heart_rate value=78
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=78 min=0 max=300
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Validating recorded_at field args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:39.478594+00:00
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:39.478594+00:00
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:39.478594+00:00
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Processing correlation_id args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 correlation_id is valid args=tuple
+2026-02-24 04:45:39 INFO cleaning service=heartbeat-monitor correlation_id=5773b0ed-bf10-49b8-9e4d-8fcadcdf5246 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Validating id field args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 UUID validation passed for id args=tuple field=id value=f727cb47-0d3f-4fb1-9414-e1dd1062ef11
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Validating customer_id field args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Validating heart_rate field args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Parsed integer for heart_rate args=tuple field=heart_rate value=65
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=65 min=0 max=300
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Validating recorded_at field args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:40.495529+00:00
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:40.495529+00:00
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:40.495529+00:00
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Processing correlation_id args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 correlation_id is valid args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Starting heartbeat cleaning args=tuple raw_keys=list
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Validating id field args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 UUID validation passed for id args=tuple field=id value=f727cb47-0d3f-4fb1-9414-e1dd1062ef11
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Validating customer_id field args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 UUID validation passed for customer_id args=tuple field=customer_id value=757b5c27-deff-4c49-9f32-4d7fee6df6a8
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Validating heart_rate field args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Parsed integer for heart_rate args=tuple field=heart_rate value=65
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Integer bounds check passed for heart_rate args=tuple field=heart_rate value=65 min=0 max=300
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Validating recorded_at field args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Parsing timestamp for recorded_at args=tuple field=recorded_at raw_value=2026-02-24T04:45:40.495529+00:00
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Parsed ISO timestamp for recorded_at args=tuple field=recorded_at parsed=2026-02-24T04:45:40.495529+00:00
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Normalized timestamp to UTC args=tuple field=recorded_at normalized=2026-02-24T04:45:40.495529+00:00
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Processing correlation_id args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 correlation_id is valid args=tuple
+2026-02-24 04:45:40 INFO cleaning service=heartbeat-monitor correlation_id=86e43dba-619c-479a-9bac-d1f7af556845 Heartbeat cleaning completed successfully args=tuple cleaned_fields=list

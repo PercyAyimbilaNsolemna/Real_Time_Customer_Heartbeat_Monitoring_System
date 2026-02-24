@@ -1,0 +1,6 @@
+2026-02-24 04:45:07 INFO consumer service=heartbeat-monitor correlation_id=None Starting consumer args=tuple topic=heartbeats group_id=heartbeat-consumer-group
+2026-02-24 04:45:23 WARNING consumer service=heartbeat-monitor correlation_id=33d0239f-5481-49fe-b3d1-68f33ba169d8 Anomalous heart rate detected args=tuple heart_rate=191
+2026-02-24 04:45:29 WARNING consumer service=heartbeat-monitor correlation_id=529a4fca-a2ae-4336-bff4-94fa9248f226 Anomalous heart rate detected args=tuple heart_rate=31
+2026-02-24 04:45:40 INFO consumer service=heartbeat-monitor correlation_id=None Shutdown requested, exiting consumer loop args=tuple
+2026-02-24 04:45:41 INFO consumer service=heartbeat-monitor correlation_id=None Consumer shutting down: flushing producer and closing consumer args=tuple
+2026-02-24 04:45:41 INFO consumer service=heartbeat-monitor correlation_id=None Consumer exited args=tuple
