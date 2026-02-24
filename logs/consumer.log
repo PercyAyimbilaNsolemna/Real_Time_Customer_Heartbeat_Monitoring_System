@@ -15,3 +15,63 @@
 2026-02-24 08:14:07 INFO consumer service=heartbeat-monitor correlation_id=None Shutdown requested, exiting consumer loop args=tuple
 2026-02-24 08:14:07 INFO consumer service=heartbeat-monitor correlation_id=None Consumer shutting down: flushing producer and closing consumer args=tuple
 2026-02-24 08:14:07 INFO consumer service=heartbeat-monitor correlation_id=None Consumer exited args=tuple
+2026-02-24 10:20:37 INFO consumer service=heartbeat-monitor correlation_id=None Starting consumer args=tuple topic=heartbeats group_id=heartbeat-consumer-group
+2026-02-24 10:20:42 WARNING consumer service=heartbeat-monitor correlation_id=b1f2eaa2-7ef3-4745-b4d4-e81365c34286 Anomalous heart rate detected args=tuple heart_rate=194
+2026-02-24 10:20:46 WARNING consumer service=heartbeat-monitor correlation_id=7d2b4706-462f-416d-bbca-e316f1f959dd Anomalous heart rate detected args=tuple heart_rate=163
+2026-02-24 10:20:47 WARNING consumer service=heartbeat-monitor correlation_id=ef999a08-b620-491e-9440-7831372c2ba7 Anomalous heart rate detected args=tuple heart_rate=171
+2026-02-24 10:21:00 WARNING consumer service=heartbeat-monitor correlation_id=f448870e-52ac-49e4-a062-4c76ff9acdc5 Anomalous heart rate detected args=tuple heart_rate=174
+2026-02-24 10:21:01 WARNING consumer service=heartbeat-monitor correlation_id=bc5380a7-12e0-4f14-948a-99c3de5d87b7 Anomalous heart rate detected args=tuple heart_rate=36
+2026-02-24 10:21:12 WARNING consumer service=heartbeat-monitor correlation_id=75814f1e-b67d-4c01-b5f7-8a763196c2ca Anomalous heart rate detected args=tuple heart_rate=200
+2026-02-24 10:21:17 INFO consumer service=heartbeat-monitor correlation_id=None Shutdown requested, exiting consumer loop args=tuple
+2026-02-24 10:21:17 INFO consumer service=heartbeat-monitor correlation_id=None Consumer shutting down: flushing producer and closing consumer args=tuple
+2026-02-24 10:21:17 INFO consumer service=heartbeat-monitor correlation_id=None Consumer exited args=tuple
+2026-02-24 10:28:55 INFO consumer service=heartbeat-monitor correlation_id=None Starting consumer args=tuple topic=heartbeats group_id=heartbeat-consumer-group
+2026-02-24 10:29:02 WARNING consumer service=heartbeat-monitor correlation_id=b9c5f6b7-cb96-433e-80be-a476a920ece2 Anomalous heart rate detected args=tuple heart_rate=176
+2026-02-24 10:29:09 WARNING consumer service=heartbeat-monitor correlation_id=876eef22-5bb0-4591-9213-3adda497b51a Anomalous heart rate detected args=tuple heart_rate=20
+2026-02-24 10:29:19 WARNING consumer service=heartbeat-monitor correlation_id=38300642-3af6-4035-8f92-b3319b6656c7 Anomalous heart rate detected args=tuple heart_rate=32
+2026-02-24 10:29:45 WARNING consumer service=heartbeat-monitor correlation_id=bbd43950-c16e-4db6-8d4a-84d13ee2596e Anomalous heart rate detected args=tuple heart_rate=171
+2026-02-24 10:29:51 WARNING consumer service=heartbeat-monitor correlation_id=fa0cd0bb-ef2a-47d8-8857-b8edf62c07c6 Anomalous heart rate detected args=tuple heart_rate=185
+2026-02-24 10:30:03 WARNING consumer service=heartbeat-monitor correlation_id=daf5ceef-f88b-414b-8fd0-97d061e20ea8 Anomalous heart rate detected args=tuple heart_rate=32
+2026-02-24 10:30:04 WARNING consumer service=heartbeat-monitor correlation_id=b14512ab-23f5-4eec-8be0-77c85962cf33 Anomalous heart rate detected args=tuple heart_rate=33
+2026-02-24 10:30:13 WARNING consumer service=heartbeat-monitor correlation_id=72057ec8-e81d-414a-b3f1-2be147dc5f43 Anomalous heart rate detected args=tuple heart_rate=165
+2026-02-24 10:30:18 WARNING consumer service=heartbeat-monitor correlation_id=dc7fe682-f0d7-4888-a28f-5633c497b3a0 Anomalous heart rate detected args=tuple heart_rate=189
+2026-02-24 10:30:21 WARNING consumer service=heartbeat-monitor correlation_id=fe517cb1-c2fc-482f-9472-22f8503b41f5 Anomalous heart rate detected args=tuple heart_rate=170
+2026-02-24 10:30:53 WARNING consumer service=heartbeat-monitor correlation_id=368522b1-3179-4f29-b62d-0fc05004fd09 Anomalous heart rate detected args=tuple heart_rate=163
+2026-02-24 10:30:58 WARNING consumer service=heartbeat-monitor correlation_id=b4b2ad89-eb1f-4e87-8724-64b69483bcba Anomalous heart rate detected args=tuple heart_rate=22
+2026-02-24 10:31:21 WARNING consumer service=heartbeat-monitor correlation_id=67df6ef2-46c5-4450-9e1c-ec586beec35a Anomalous heart rate detected args=tuple heart_rate=27
+2026-02-24 10:31:23 WARNING consumer service=heartbeat-monitor correlation_id=9ff404de-e623-4f23-bf47-3fb8c417398f Anomalous heart rate detected args=tuple heart_rate=200
+2026-02-24 10:31:40 WARNING consumer service=heartbeat-monitor correlation_id=23ced6b9-eb55-439f-8923-69068f58c636 Anomalous heart rate detected args=tuple heart_rate=166
+2026-02-24 10:31:44 WARNING consumer service=heartbeat-monitor correlation_id=3a860943-a3c0-4e46-9a94-6b7877327240 Anomalous heart rate detected args=tuple heart_rate=166
+2026-02-24 10:31:59 WARNING consumer service=heartbeat-monitor correlation_id=d45c9236-d4a6-498e-bee1-80d4017a416f Anomalous heart rate detected args=tuple heart_rate=172
+2026-02-24 10:32:12 WARNING consumer service=heartbeat-monitor correlation_id=01f85319-75d5-4c25-9b60-5abff6d083a3 Anomalous heart rate detected args=tuple heart_rate=39
+2026-02-24 10:32:13 WARNING consumer service=heartbeat-monitor correlation_id=45e804ee-31b7-4272-b50f-ffe0d4fa9bc8 Anomalous heart rate detected args=tuple heart_rate=28
+2026-02-24 10:32:31 WARNING consumer service=heartbeat-monitor correlation_id=5ffbbcfb-bbea-4446-b486-d5eeb0dc8c84 Anomalous heart rate detected args=tuple heart_rate=28
+2026-02-24 10:32:35 WARNING consumer service=heartbeat-monitor correlation_id=20874b97-88c5-4c04-aadb-796c8a65f7b8 Anomalous heart rate detected args=tuple heart_rate=33
+2026-02-24 10:32:48 INFO consumer service=heartbeat-monitor correlation_id=None Shutdown requested, exiting consumer loop args=tuple
+2026-02-24 10:38:17 INFO consumer service=heartbeat-monitor correlation_id=None Starting consumer args=tuple topic=heartbeats group_id=heartbeat-consumer-group
+2026-02-24 10:38:22 WARNING consumer service=heartbeat-monitor correlation_id=60f7cd68-7763-46bc-8e87-82d84397fe33 Anomalous heart rate detected args=tuple heart_rate=166
+2026-02-24 10:38:24 WARNING consumer service=heartbeat-monitor correlation_id=5a9eb34f-c036-49bb-bd34-efded7bd5c41 Anomalous heart rate detected args=tuple heart_rate=199
+2026-02-24 10:38:33 WARNING consumer service=heartbeat-monitor correlation_id=dd5b7bcb-a1de-4409-84f3-85dfe66c2ac5 Anomalous heart rate detected args=tuple heart_rate=188
+2026-02-24 10:39:00 WARNING consumer service=heartbeat-monitor correlation_id=7a6f5049-50b7-40bd-a399-a9f6f836e5dd Anomalous heart rate detected args=tuple heart_rate=23
+2026-02-24 10:39:03 WARNING consumer service=heartbeat-monitor correlation_id=87fef988-7201-4737-9269-fffc9a6559cd Anomalous heart rate detected args=tuple heart_rate=31
+2026-02-24 10:39:22 WARNING consumer service=heartbeat-monitor correlation_id=862bc6b5-55e9-4498-acd8-165059f86d8b Anomalous heart rate detected args=tuple heart_rate=164
+2026-02-24 10:39:24 WARNING consumer service=heartbeat-monitor correlation_id=c96780bf-3425-40b3-a6d0-bd15cacb9f38 Anomalous heart rate detected args=tuple heart_rate=200
+2026-02-24 10:39:29 WARNING consumer service=heartbeat-monitor correlation_id=2987b38f-15f0-4a55-892e-fb07519fe91a Anomalous heart rate detected args=tuple heart_rate=187
+2026-02-24 10:39:32 WARNING consumer service=heartbeat-monitor correlation_id=8367c6f5-1aca-424d-920e-19f4969f999e Anomalous heart rate detected args=tuple heart_rate=31
+2026-02-24 10:40:11 WARNING consumer service=heartbeat-monitor correlation_id=e8ff8256-d52f-4722-9e30-8340d93f8d6c Anomalous heart rate detected args=tuple heart_rate=200
+2026-02-24 10:40:13 WARNING consumer service=heartbeat-monitor correlation_id=626c4c3f-9cc6-47cb-8a92-e01b59da6c07 Anomalous heart rate detected args=tuple heart_rate=175
+2026-02-24 10:40:14 WARNING consumer service=heartbeat-monitor correlation_id=fe9acab6-d55b-4bda-b900-8c569f16b788 Anomalous heart rate detected args=tuple heart_rate=195
+2026-02-24 10:40:51 WARNING consumer service=heartbeat-monitor correlation_id=f4e7647b-e077-4faa-9544-b48df41dbaee Anomalous heart rate detected args=tuple heart_rate=34
+2026-02-24 10:40:56 WARNING consumer service=heartbeat-monitor correlation_id=c7205526-b8c8-4e56-87eb-28ee7fd07440 Anomalous heart rate detected args=tuple heart_rate=180
+2026-02-24 10:41:03 WARNING consumer service=heartbeat-monitor correlation_id=93678ced-41a7-4d87-8522-327529628a36 Anomalous heart rate detected args=tuple heart_rate=165
+2026-02-24 10:41:08 WARNING consumer service=heartbeat-monitor correlation_id=009edfed-4175-45b1-a94e-73e5c812f731 Anomalous heart rate detected args=tuple heart_rate=171
+2026-02-24 10:41:19 WARNING consumer service=heartbeat-monitor correlation_id=ba553937-0b39-4e30-abca-eed1f0db3499 Anomalous heart rate detected args=tuple heart_rate=167
+2026-02-24 10:41:46 WARNING consumer service=heartbeat-monitor correlation_id=7033a98b-1428-4678-b97f-857a3e9b1050 Anomalous heart rate detected args=tuple heart_rate=165
+2026-02-24 10:41:51 WARNING consumer service=heartbeat-monitor correlation_id=d864c215-c08d-41a7-a7c6-54be52fd2b95 Anomalous heart rate detected args=tuple heart_rate=27
+2026-02-24 10:41:53 WARNING consumer service=heartbeat-monitor correlation_id=5fb15549-a372-484a-b399-86f590763f43 Anomalous heart rate detected args=tuple heart_rate=20
+2026-02-24 10:41:58 WARNING consumer service=heartbeat-monitor correlation_id=e05fe044-113b-4f33-b40d-c287a7bce859 Anomalous heart rate detected args=tuple heart_rate=185
+2026-02-24 10:42:14 WARNING consumer service=heartbeat-monitor correlation_id=86781845-eaa3-4eba-99eb-61d4f128adeb Anomalous heart rate detected args=tuple heart_rate=21
+2026-02-24 10:42:21 WARNING consumer service=heartbeat-monitor correlation_id=ebd70a0a-cfb0-49bd-8ea8-6144b38a9f28 Anomalous heart rate detected args=tuple heart_rate=170
+2026-02-24 10:42:22 INFO consumer service=heartbeat-monitor correlation_id=None Shutdown requested, exiting consumer loop args=tuple
+2026-02-24 10:42:23 INFO consumer service=heartbeat-monitor correlation_id=None Consumer shutting down: flushing producer and closing consumer args=tuple
+2026-02-24 10:42:23 INFO consumer service=heartbeat-monitor correlation_id=None Consumer exited args=tuple
