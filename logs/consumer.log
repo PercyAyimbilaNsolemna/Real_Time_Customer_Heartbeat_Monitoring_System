@@ -4,3 +4,14 @@
 2026-02-24 04:45:40 INFO consumer service=heartbeat-monitor correlation_id=None Shutdown requested, exiting consumer loop args=tuple
 2026-02-24 04:45:41 INFO consumer service=heartbeat-monitor correlation_id=None Consumer shutting down: flushing producer and closing consumer args=tuple
 2026-02-24 04:45:41 INFO consumer service=heartbeat-monitor correlation_id=None Consumer exited args=tuple
+2026-02-24 08:13:37 INFO consumer service=heartbeat-monitor correlation_id=None Starting consumer args=tuple topic=heartbeats group_id=heartbeat-consumer-group
+2026-02-24 08:13:42 WARNING consumer service=heartbeat-monitor correlation_id=98c5a1a1-e887-45a5-8512-e44b3797d72d Anomalous heart rate detected args=tuple heart_rate=161
+2026-02-24 08:13:42 WARNING consumer service=heartbeat-monitor correlation_id=b929e3b0-f175-4a24-aa77-f5806da57c78 Anomalous heart rate detected args=tuple heart_rate=33
+2026-02-24 08:13:45 WARNING consumer service=heartbeat-monitor correlation_id=cf7b941a-af71-40e1-a56a-a7c456dd567a Anomalous heart rate detected args=tuple heart_rate=35
+2026-02-24 08:13:49 WARNING consumer service=heartbeat-monitor correlation_id=5622337a-6737-4879-a61e-dd9c62a216f7 Anomalous heart rate detected args=tuple heart_rate=34
+2026-02-24 08:13:50 WARNING consumer service=heartbeat-monitor correlation_id=b536e99c-c2e4-4bfa-8c17-3b19ecb37d3a Anomalous heart rate detected args=tuple heart_rate=22
+2026-02-24 08:14:02 WARNING consumer service=heartbeat-monitor correlation_id=d9550c26-2521-41c4-b28e-b18d76480bd0 Anomalous heart rate detected args=tuple heart_rate=35
+2026-02-24 08:14:04 WARNING consumer service=heartbeat-monitor correlation_id=3c89fb13-af13-4713-8088-9dc6e8af7f62 Anomalous heart rate detected args=tuple heart_rate=164
+2026-02-24 08:14:07 INFO consumer service=heartbeat-monitor correlation_id=None Shutdown requested, exiting consumer loop args=tuple
+2026-02-24 08:14:07 INFO consumer service=heartbeat-monitor correlation_id=None Consumer shutting down: flushing producer and closing consumer args=tuple
+2026-02-24 08:14:07 INFO consumer service=heartbeat-monitor correlation_id=None Consumer exited args=tuple

@@ -95,12 +95,28 @@ def run() -> None:
                     try:
                         value = msg.value
                     except Exception:
-                        logger.exception("Failed to deserialize message; sending to DLQ")
-                        # send raw payload to DLQ
+                        # Deserialization failed; persist bad record and then commit
+                        raw_payload = msg.value.decode("utf-8", errors="replace") if isinstance(msg.value, (bytes, bytearray)) else str(msg.value)
+                        correlation_id = None
                         try:
-                            producer.send(dlq_topic, value={"error": "deserialization_error", "raw": msg.value.decode('utf-8', errors='replace')})
+                            try:
+                                parsed = json.loads(raw_payload)
+                                correlation_id = parsed.get("correlation_id")
+                            except Exception:
+                                pass
+
+                            from app.database.db import persist_bad_record_with_fallback
+
+                            persist_bad_record_with_fallback(raw_payload, "deserialization_error", source_topic=getattr(msg, "topic", None), partition=getattr(msg, "partition", None), offset=getattr(msg, "offset", None), correlation_id=correlation_id)
+                            logger.info("Persisted deserialization-failed message to bad_heartbeats", extra={"topic": getattr(msg, "topic", None), "partition": getattr(msg, "partition", None), "offset": getattr(msg, "offset", None)})
+                        except Exception:
+                            logger.exception("Failed handling deserialization error")
+                        # publish to DLQ as secondary mechanism
+                        try:
+                            producer.send(dlq_topic, value={"error": "deserialization_error", "raw": raw_payload})
                         except Exception:
                             logger.exception("Failed to send to DLQ")
+                        # commit offset only after persistence
                         consumer.commit()
                         continue
 
@@ -109,11 +125,20 @@ def run() -> None:
                         cleaned = clean_heartbeat(value)
                     except DataQualityError as dq:
                         correlation_id = value.get("correlation_id") if isinstance(value, dict) else None
-                        logger.warning("Message failed data quality checks, routing to DLQ", extra={"error": str(dq), "correlation_id": correlation_id})
+                        logger.info("Data quality failure detected; persisting bad record", extra={"correlation_id": correlation_id})
+                        try:
+                            from app.database.db import persist_bad_record_with_fallback
+
+                            persist_bad_record_with_fallback(value, "data_quality_failed", source_topic=getattr(msg, "topic", None), partition=getattr(msg, "partition", None), offset=getattr(msg, "offset", None), correlation_id=correlation_id)
+                            logger.info("Persisted data-quality-failed message to bad_heartbeats", extra={"correlation_id": correlation_id})
+                        except Exception:
+                            logger.exception("Failed to persist data-quality-failed record")
+                        # publish to DLQ as secondary mechanism
                         try:
                             producer.send(dlq_topic, value={"error": "data_quality_failed", "reason": str(dq), "message": value})
                         except Exception:
                             logger.exception("Failed to send data-quality-failed message to DLQ")
+                        # commit offset only after persistence
                         consumer.commit()
                         continue
 
@@ -135,12 +160,20 @@ def run() -> None:
                         # commit offset only after successful insert
                         consumer.commit()
                     except Exception:
-                        logger.exception("DB upsert failed after retries; message will be skipped")
-                        # send to DLQ for manual inspection
+                        logger.info("DB upsert failed; persisting bad record before committing offset", extra={"correlation_id": cleaned.get("correlation_id")})
+                        try:
+                            from app.database.db import persist_bad_record_with_fallback
+
+                            persist_bad_record_with_fallback(value, "db_upsert_failed", source_topic=getattr(msg, "topic", None), partition=getattr(msg, "partition", None), offset=getattr(msg, "offset", None), correlation_id=cleaned.get("correlation_id"))
+                            logger.info("Persisted DB-failure message to bad_heartbeats", extra={"correlation_id": cleaned.get("correlation_id")})
+                        except Exception:
+                            logger.exception("Failed to persist DB-failure record")
+                        # publish to DLQ as secondary mechanism
                         try:
                             producer.send(dlq_topic, value={"error": "db_upsert_failed", "message": value})
                         except Exception:
                             logger.exception("Failed to send DB-failure message to DLQ")
+                        # commit offset only after persistence
                         consumer.commit()
 
             except Exception:
