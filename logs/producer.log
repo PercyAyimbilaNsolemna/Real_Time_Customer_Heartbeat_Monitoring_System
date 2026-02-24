@@ -1,3 +1,6 @@
 2026-02-24 04:45:07 INFO producer service=heartbeat-monitor correlation_id=None Attempting to connect to Kafka args=tuple bootstrap_servers=list
 2026-02-24 04:45:07 INFO producer service=heartbeat-monitor correlation_id=None Connected to Kafka args=tuple bootstrap_servers=list
 2026-02-24 04:45:41 INFO producer service=heartbeat-monitor correlation_id=None Flushing producer args=tuple
+2026-02-24 08:13:37 INFO producer service=heartbeat-monitor correlation_id=None Attempting to connect to Kafka args=tuple bootstrap_servers=list
+2026-02-24 08:13:37 INFO producer service=heartbeat-monitor correlation_id=None Connected to Kafka args=tuple bootstrap_servers=list
+2026-02-24 08:14:07 INFO producer service=heartbeat-monitor correlation_id=None Flushing producer args=tuple

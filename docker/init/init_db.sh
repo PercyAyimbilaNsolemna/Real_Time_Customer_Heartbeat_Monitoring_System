@@ -24,6 +24,21 @@ CREATE TABLE IF NOT EXISTS heartbeats (
 
 CREATE INDEX IF NOT EXISTS idx_heartbeats_recorded_at ON heartbeats (recorded_at);
 CREATE INDEX IF NOT EXISTS idx_heartbeats_customer_id ON heartbeats (customer_id);
+
+# Table for persistent storage of bad records for auditability
+CREATE TABLE IF NOT EXISTS bad_heartbeats (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  raw_payload JSONB NOT NULL,
+  error_reason TEXT NOT NULL,
+  source_topic TEXT,
+  partition INT,
+  offset BIGINT,
+  correlation_id UUID NULL,
+  failed_at TIMESTAMPTZ DEFAULT now()
+);
+
+CREATE INDEX IF NOT EXISTS idx_bad_heartbeats_failed_at ON bad_heartbeats (failed_at);
+CREATE INDEX IF NOT EXISTS idx_bad_heartbeats_correlation_id ON bad_heartbeats (correlation_id);
 SQL
 
 echo "Database initialization completed"
